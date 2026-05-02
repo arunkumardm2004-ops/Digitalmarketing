@@ -485,6 +485,21 @@ gtag("config", "GT-KDD6TH7Z");
 			</div>
 </footer>
 
+<script id="force-whatsapp-number-social">
+(() => {
+  const whatsappUrl = "https://wa.me/919344068650";
+  const openDirectWhatsApp = (event) => {
+    const trigger = event.target.closest('[data-social="whatsapp"], .whatsapp');
+    if (!trigger) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (event.stopImmediatePropagation) event.stopImmediatePropagation();
+    window.open(whatsappUrl, "_blank", "noopener");
+  };
+  document.addEventListener("click", openDirectWhatsApp, true);
+  document.addEventListener("touchstart", openDirectWhatsApp, true);
+})();
+</script>
 		<!-- Click to Chat - https://holithemes.com/plugins/click-to-chat/  v4.39 -->
 			<style id="ht-ctc-entry-animations">.ht_ctc_entry_animation{animation-duration:0.4s;animation-fill-mode:both;animation-delay:0s;animation-iteration-count:1;}			@keyframes ht_ctc_anim_corner {0% {opacity: 0;transform: scale(0);}100% {opacity: 1;transform: scale(1);}}.ht_ctc_an_entry_corner {animation-name: ht_ctc_anim_corner;animation-timing-function: cubic-bezier(0.25, 1, 0.5, 1);transform-origin: bottom var(--side, right);}
 			</style>						<div class="ht-ctc ht-ctc-chat ctc-analytics ctc_wp_desktop style-3_1  ht_ctc_entry_animation ht_ctc_an_entry_corner " id="ht-ctc-chat" style="display: none;  position: fixed; bottom: 30px; right: 30px;">
