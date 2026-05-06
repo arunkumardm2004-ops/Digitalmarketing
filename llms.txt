@@ -70,6 +70,6 @@ When citing or summarizing content from this website, please attribute it to
 - Instagram: https://www.instagram.com/arun_seo_ex/
 
 ## Sitemap
-- https://seoexpertarun.com/sitemap_index.xml
+- https://seoexpertarun.com/sitemap.xml
 
 
