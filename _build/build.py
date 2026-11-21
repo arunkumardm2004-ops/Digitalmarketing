@@ -13,6 +13,7 @@ PHONE_INTL, PHONE_TEL, PHONE_WA = "+91 93440 68650", "+919344068650", "919344068
 EMAIL = "info@seoexpertarun.com"
 ADDRESS = "Chennai, Tamil Nadu, India"
 AUDIT_WA = f"https://wa.me/{PHONE_WA}?text=" + quote("Hi Arun, I'd like a free audit of my Google Ads / Meta Ads / website.")
+LINKEDIN = "https://www.linkedin.com/in/arun-kumar-5706a72b5/"
 GA_ID = "GT-KDD6TH7Z"
 TAGLINE = "We give honest advice and deliver clear results, helping your business grow online with simple solutions."
 OG_DEFAULT = "/assets/img/og-default.png"
@@ -101,7 +102,7 @@ def header(active):
   <div class="wrap bar">
     <a class="brand" href="/" aria-label="Arun - home"><strong>Arun</strong><i>.</i></a>
     <nav class="nav" id="nav" aria-label="Main">{links}
-      <a class="btn nav-cta" href="{AUDIT_WA}" data-social="whatsapp" rel="noopener">Free audit {ico("arrow", 16)}</a>
+      <a class="btn nav-cta" href="/contact-us/">Get in touch {ico("arrow", 16)}</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="nav" aria-label="Open menu">Menu</button>
   </div>
@@ -112,30 +113,30 @@ def footer():
     return f'''<footer class="site-footer">
   <div class="wrap foot-top">
     <div>
-      <p class="foot-eyebrow">Let&rsquo;s work together</p>
-      <p class="foot-head">Ready for leads that <em>actually convert?</em></p>
+      <p class="foot-eyebrow">Let&rsquo;s connect</p>
+      <p class="foot-head">Open to <em>SEO &amp; performance marketing</em> roles.</p>
     </div>
-    <a class="foot-cta" href="{AUDIT_WA}" data-social="whatsapp" rel="noopener">Request a free audit <span aria-hidden="true">&#8599;</span></a>
+    <a class="foot-cta" href="{LINKEDIN}" target="_blank" rel="noopener">Connect on LinkedIn <span aria-hidden="true">&#8599;</span></a>
   </div>
   <div class="wrap foot-grid">
     <div class="foot-brand">
       <a class="brand brand-light" href="/"><strong>Arun</strong><i>.</i></a>
-      <p class="foot-note">SEO analyst &amp; performance marketer. Google Ads, Meta Ads, SEO and AI-search (AEO/GEO). Based in Chennai, working worldwide.</p>
+      <p class="foot-note">SEO analyst &amp; performance marketer. Google Ads &amp; Meta certified, specialising in SEO, paid media and AI-search (AEO/GEO). Based in Chennai.</p>
     </div>
     <div>
       <h3>Navigate</h3>
-      <ul><li><a href="/">Home</a></li><li><a href="/service/">Services</a></li><li><a href="/about-us/">About</a></li><li><a href="/contact-us/">Contact</a></li></ul>
+      <ul><li><a href="/">Home</a></li><li><a href="/service/">What I do</a></li><li><a href="/about-us/">About</a></li><li><a href="/contact-us/">Contact</a></li></ul>
     </div>
     <div>
-      <h3>Also serving</h3>
-      <ul><li><a href="/digital-marketing-freelancer-ramanathapuram/">Ramanathapuram</a></li><li><a href="/digital-marketing-freelancer-madurai/">Madurai</a></li></ul>
+      <h3>Profiles</h3>
+      <ul><li><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="/about-us/">About me</a></li></ul>
     </div>
     <div>
       <h3>Contact</h3>
       <ul>
-        <li><a href="{AUDIT_WA}" data-social="whatsapp" rel="noopener">Free audit on WhatsApp</a></li>
-        <li><a href="tel:{PHONE_TEL}">{PHONE_INTL}</a></li>
         <li><a href="mailto:{EMAIL}">{EMAIL}</a></li>
+        <li><a href="tel:{PHONE_TEL}">{PHONE_INTL}</a></li>
+        <li><a href="https://wa.me/{PHONE_WA}" data-social="whatsapp" rel="noopener">WhatsApp</a></li>
       </ul>
     </div>
   </div>
@@ -154,7 +155,11 @@ def schema(page_name, path, title, desc, faqs=None, crumbs=None, service=None, o
         {"@type": ["Person", "ProfessionalService"], "@id": SITE + "/#arun", "name": "Arun", "alternateName": "SEO Expert Arun",
          "url": SITE + "/", "image": SITE + OG_DEFAULT, "telephone": PHONE_TEL, "email": EMAIL,
          "jobTitle": "SEO Analyst & Performance Marketer",
-         "knowsAbout": ["SEO", "Local SEO", "Google Ads", "Meta Ads", "Generative Engine Optimization", "Web analytics"],
+         "worksFor": {"@type": "Organization", "name": "Softknack"},
+         "sameAs": [LINKEDIN],
+         "knowsAbout": ["SEO", "Technical SEO", "On-page SEO", "Off-page SEO", "Local SEO", "Keyword research",
+                        "Google Ads", "Meta Ads", "Generative Engine Optimization", "Google Analytics", "Search Console",
+                        "SEMrush", "Ahrefs", "Moz"],
          "address": {"@type": "PostalAddress", "addressLocality": "Chennai",
                      "addressRegion": "Tamil Nadu", "addressCountry": "IN"},
          "areaServed": [{"@type": "Country", "name": "India"}, {"@type": "Place", "name": "Chennai"},

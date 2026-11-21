@@ -147,6 +147,29 @@ em{font-style:italic}
 .engines li{font:500 1.25rem var(--serif);color:var(--ink);display:flex;align-items:center;gap:13px}
 .engines li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--signal)}
 
+/* ---------- two roles ---------- */
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.role-card{border:1px solid var(--rule);border-radius:18px;padding:clamp(28px,3vw,42px);background:var(--card);transition:transform .4s var(--ease),box-shadow .4s,border-color .4s}
+.role-card:hover{transform:translateY(-5px);border-color:var(--ink);box-shadow:0 22px 50px -26px rgba(22,21,15,.5)}
+.rc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.rc-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:13px;background:var(--paper-2);color:var(--signal)}
+.rc-ic .i{width:26px;height:26px}
+.rc-n{font:600 .72rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.role-card h3{font-size:clamp(1.6rem,2.6vw,2.1rem);margin-bottom:12px}
+.role-card p{font-size:1rem;line-height:1.6;color:var(--ink-2)}
+.rc-skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding-top:20px;border-top:1px solid var(--rule)}
+.rc-skills li{font:600 .68rem/1 var(--mono);letter-spacing:.05em;text-transform:uppercase;border:1px solid var(--rule);border-radius:999px;padding:8px 12px;color:var(--ink-2)}
+
+/* ---------- experience timeline ---------- */
+.exp{border-top:1px solid var(--ink)}
+.exp-item{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(0,9fr);gap:40px;padding:clamp(28px,3.2vw,44px) 0;border-bottom:1px solid var(--rule);align-items:start}
+.exp-period{display:block;font:600 .72rem var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--signal);margin-bottom:12px}
+.exp-meta h3{font-size:clamp(1.4rem,2.2vw,1.9rem);line-height:1.1}
+.exp-co{display:block;margin-top:6px;color:var(--mute);font-size:.98rem}
+.exp-points{display:grid;gap:12px;padding-top:4px}
+.exp-points li{display:flex;gap:14px;font-size:1rem;line-height:1.55;color:var(--ink-2)}
+.exp-points li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--signal);flex:none;margin-top:.5em}
+
 /* ---------- compare (why work with me) ---------- */
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
 .vs-col{border:1px solid var(--rule);border-radius:16px;padding:clamp(26px,3vw,40px);background:var(--card)}
@@ -315,7 +338,8 @@ em{font-style:italic}
   .pf-nav .pill{margin-top:22px}
   .sh{grid-template-columns:1fr;gap:16px}.sh .more{grid-column:1}
   .about{grid-template-columns:1fr;gap:16px}
-  .vs{grid-template-columns:1fr;gap:16px}
+  .vs,.roles{grid-template-columns:1fr;gap:16px}
+  .exp-item{grid-template-columns:1fr;gap:16px}
   .stats{grid-template-columns:1fr 1fr}.stat{padding-right:24px}.stat:nth-child(2n){border-right:0;padding-right:0}.stat:nth-child(n+3){border-top:1px solid var(--rule)}
   .work{grid-template-columns:1fr}.case:nth-child(even){padding-left:0;border-left:0}.case{padding-right:0}
 }
