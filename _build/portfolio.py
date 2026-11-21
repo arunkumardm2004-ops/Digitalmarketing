@@ -216,7 +216,7 @@ def build_home():
 <span>Chennai, India</span>
 <nav aria-label="Footer"><a href="{B.LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a><a href="/about-us/">About</a><a href="/contact-us/">Contact</a><a href="#top">Back to top &#8593;</a></nav></div></div></section>'''
 
-    body = hero + f"<div class=\"main-flow\">{roles}{ai}{experience}{work}{method}{checks}{about_html}{toolkit}{voices}</div>" + contact
+    body = hero + f"<div class=\"main-flow\">{roles}{ai}{experience}{work}{method}{checks}{about_html}{toolkit}</div>" + contact
 
     ld = B.schema("home", path, TITLE, DESC, dates=dates, og=OG_HOME)
     url = B.SITE + path
