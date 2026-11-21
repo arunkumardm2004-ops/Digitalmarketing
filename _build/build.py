@@ -153,7 +153,7 @@ def schema(page_name, path, title, desc, faqs=None, crumbs=None, service=None, o
     url = SITE + path
     graph = [
         {"@type": ["Person", "ProfessionalService"], "@id": SITE + "/#arun", "name": "Arun", "alternateName": "SEO Expert Arun",
-         "url": SITE + "/", "image": SITE + OG_DEFAULT, "telephone": PHONE_TEL, "email": EMAIL,
+         "url": SITE + "/", "image": SITE + "/assets/img/arun.webp", "telephone": PHONE_TEL, "email": EMAIL,
          "jobTitle": "SEO Analyst & Performance Marketer",
          "worksFor": {"@type": "Organization", "name": "Softknack"},
          "sameAs": [LINKEDIN],
