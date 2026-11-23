@@ -422,3 +422,25 @@ em{font-style:italic}
   .c-links a{flex-direction:column;gap:4px}
   .marquee span{font-size:1.15rem}
 }
+
+/* ---------- mobile optimisation ---------- */
+@media (max-width:560px){
+  .sec{padding-top:clamp(54px,13vw,80px)}
+  .night{margin-top:clamp(54px,13vw,80px);padding:clamp(56px,13vw,140px) 0}
+  .offer,.contact{margin-top:clamp(54px,13vw,80px)}
+  .hero{padding-top:clamp(96px,24vw,120px)}
+  .hero h1{font-size:clamp(2.1rem,8vw,2.6rem)}
+  .hero .role{letter-spacing:.1em;font-size:.68rem}
+  .hero .certs{flex-wrap:wrap;letter-spacing:.07em;font-size:.64rem}
+  .hero-r .meta-row{letter-spacing:.05em;font-size:.64rem}
+  .sh{margin-bottom:clamp(26px,7vw,40px)}
+  .res-m li{gap:12px}
+  .rm-k{max-width:9.5em}
+  .auto h3{font-size:1.3rem}
+  .foot{gap:14px}
+}
+@media (max-width:400px){
+  .stats{grid-template-columns:1fr}
+  .stat{border-right:0;padding:22px 0 24px}
+  .stat:nth-child(n+2){border-top:1px solid var(--rule)}
+}
