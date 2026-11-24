@@ -48,7 +48,11 @@
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
     }, { rootMargin: "0px 0px -7% 0px", threshold: 0.06 });
-    items.forEach(function (el) { io.observe(el); });
+    items.forEach(function (el) {
+      // reveal anything already in (or near) the first screen immediately; animate the rest on scroll
+      if (el.getBoundingClientRect().top < window.innerHeight * 1.3) el.classList.add("in");
+      else io.observe(el);
+    });
   } else { items.forEach(function (el) { el.classList.add("in"); }); }
 
   // WhatsApp enquiry form
@@ -67,6 +71,21 @@
   d.addEventListener("click", function (e) {
     var a = e.target.closest('[data-social="whatsapp"]');
     if (a && typeof window.gtag === "function") window.gtag("event", "click to chat", { number: "919344068650", url: location.href });
+  });
+
+  // email fallback: build a mailto from the same form fields
+  d.querySelectorAll("[data-mail-form]").forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      var form = a.closest("form"); if (!form) return;
+      e.preventDefault();
+      var lines = [];
+      new FormData(form).forEach(function (v, k) {
+        v = String(v || "").trim();
+        if (v) lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + v);
+      });
+      var qs = "?subject=" + encodeURIComponent("Website enquiry") + (lines.length ? "&body=" + encodeURIComponent(lines.join("\n")) : "");
+      window.location.href = "mailto:" + a.getAttribute("data-mail") + qs;
+    });
   });
 
   d.querySelectorAll("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
