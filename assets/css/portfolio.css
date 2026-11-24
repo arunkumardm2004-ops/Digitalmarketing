@@ -96,7 +96,7 @@ em{font-style:italic}
 .stat .k{display:block;font:600 .68rem var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
 .stat .v{display:block;font:500 clamp(1.9rem,2.7vw,2.6rem)/1 var(--serif);letter-spacing:-.02em;color:var(--ink)}
 .stat .v small{font-size:.46em;color:var(--signal);margin-left:.08em;letter-spacing:0}
-.stat .s{display:block;font-size:.9rem;color:var(--ink-2);margin-top:12px;max-width:20em}
+.stat .s{display:block;font-size:.9rem;color:var(--ink-2);margin-top:12px;max-width:15em;min-height:2.9em}
 
 /* marquee */
 .marquee{border-block:1px solid var(--rule);overflow:hidden;white-space:nowrap;padding:14px 0;margin-top:clamp(46px,6vw,76px);-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
@@ -346,7 +346,7 @@ em{font-style:italic}
 .ai-steps{counter-reset:step;display:grid;grid-template-columns:repeat(2,1fr);gap:16px 48px;max-width:920px}
 .ai-steps li{counter-increment:step;position:relative;padding-left:42px;font-size:.98rem;line-height:1.5;color:var(--ink-2)}
 .ai-steps li::before{content:counter(step);position:absolute;left:0;top:-3px;font:500 1.15rem var(--serif);color:var(--signal)}
-.ai-note{margin-top:24px;font-family:var(--serif);font-style:italic;font-size:1.12rem;line-height:1.4;color:var(--ink);max-width:40em}
+.method-ai .ai-note{margin-top:30px;padding-left:42px;font-family:var(--serif);font-style:italic;font-size:1.12rem;line-height:1.4;color:var(--ink);max-width:42em}
 
 /* ---------- certifications ---------- */
 .cert-list{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--ink);max-width:760px}
@@ -363,6 +363,46 @@ em{font-style:italic}
 .auto h3{font-size:1.4rem;margin-bottom:12px;color:var(--ink);display:flex;align-items:baseline;gap:12px}
 .auto h3::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--signal);flex:none;transform:translateY(-3px)}
 .auto p{font-size:.96rem;line-height:1.55;color:var(--ink-2);max-width:36em}
+
+/* ---------- AI citation check ---------- */
+.cite{border-top:1px solid var(--rule);margin-top:clamp(30px,4vw,50px);padding-top:30px}
+.cite .lbl{display:block;color:var(--mute);margin-bottom:16px}
+.cite .cite-lead{font-size:1rem;line-height:1.55;color:var(--ink-2);max-width:42em;margin-bottom:28px}
+.cite-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink);max-width:720px}
+.cite-stats li{padding:26px 30px 28px 0;border-right:1px solid var(--rule)}
+.cite-stats li:last-child{border-right:0;padding-right:0}
+.cs-v{display:block;font:500 clamp(2.4rem,4.2vw,3.5rem)/1 var(--serif);color:var(--ink);letter-spacing:-.02em}
+.cs-v small{font-size:.36em;color:var(--signal);margin-left:.06em;letter-spacing:0;vertical-align:baseline}
+.cs-k{display:block;font:600 .66rem/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-top:16px}
+.cite-note{font-size:.9rem;line-height:1.55;color:var(--mute);max-width:46em;margin-top:22px}
+
+/* ---------- automation proof + own site ---------- */
+.aproof{border-top:1px solid var(--rule);margin-top:clamp(40px,5vw,64px);padding-top:30px}
+.aproof .lbl{display:block;color:var(--mute);margin-bottom:18px}
+.aproof-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink);border-left:1px solid var(--rule)}
+.aproof-grid>div{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:22px 18px 24px}
+.ap-v{display:block;font:500 clamp(1.7rem,2.6vw,2.3rem)/1 var(--serif);color:var(--ink);letter-spacing:-.02em}
+.ap-k{display:block;font:600 .62rem/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);margin-top:12px}
+.aproof-note{font-size:.92rem;line-height:1.55;color:var(--ink-2);max-width:48em;margin-top:22px}
+@media (max-width:560px){.aproof-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* restore component spacing/alignment defeated by the global .pf p/ul reset */
+.res .res-did{margin-bottom:22px}
+.res .res-tools{margin-bottom:22px}
+.res .res-next{margin-top:auto;padding-top:18px}
+.aproof .aproof-note{margin-top:22px}
+.cite .cite-note{margin-top:22px}
+
+/* ---------- keyword rankings ---------- */
+.rank{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(30px,5vw,72px);align-items:center;border-top:1px solid var(--ink);padding-top:clamp(34px,4vw,54px)}
+.rank-v{display:block;font:500 clamp(5rem,12vw,9.5rem)/.85 var(--serif);color:var(--ink);letter-spacing:-.04em}
+.rank-k{display:block;font:600 .72rem/1.5 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--signal);margin-top:18px;max-width:15em}
+.rank-ctx p{font-size:clamp(1.05rem,1.3vw,1.22rem);line-height:1.55;color:var(--ink-2);max-width:34em}
+.rank-ctx strong{color:var(--ink);font-weight:600}
+.rank .rank-meta{display:flex;flex-wrap:wrap;gap:16px 44px;margin-top:30px;border-top:1px solid var(--rule);padding-top:24px}
+.rank-meta li{display:flex;flex-direction:column;gap:6px;font-size:.9rem;color:var(--mute)}
+.rm-n{font:500 1.7rem/1 var(--serif);color:var(--ink);letter-spacing:-.01em}
+@media (max-width:820px){.rank{grid-template-columns:1fr;gap:22px;align-items:start}}
 
 /* ---------- responsive: new components ---------- */
 @media (max-width:1080px){
